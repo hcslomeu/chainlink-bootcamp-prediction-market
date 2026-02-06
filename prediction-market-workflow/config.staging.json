@@ -1,0 +1,10 @@
+{
+  "openaiModel": "gpt-4o",
+  "evms": [
+    {
+      "marketAddress": "0xfc829CE2d8D8bA55367a1cC55FFF7cc72e1C1C08",
+      "chainSelectorName": "ethereum-testnet-sepolia",
+      "gasLimit": "500000"
+    }
+  ]
+}

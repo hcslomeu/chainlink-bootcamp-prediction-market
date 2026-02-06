@@ -1,0 +1,41 @@
+# Environment variables and secrets
+*.env
+secrets.yaml
+secrets.yml
+
+# API keys and credentials
+*.key
+*.pem
+*.p12
+*.pfx
+
+# Local configuration
+.env.local
+.env.*.local
+
+# Dependencies
+node_modules/
+vendor/
+
+# Build outputs
+dist/
+build/
+out/
+*.log
+
+# Cache and temp files
+.cache/
+*.tmp
+*.temp
+tmp.*
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
